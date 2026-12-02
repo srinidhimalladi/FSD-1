@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 1000px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: blue;
+}
+
+h2 {
+    color: green;
+}
+
+input {
+    padding: 10px;
+    margin: 8px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 12px;
+}
+
+th {
+    background-color: lightgray;
+}

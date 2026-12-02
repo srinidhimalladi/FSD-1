@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Management</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Product Management System</h1>
+
+        <a href="/add" class="btn">Add New Product</a>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Description</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <% products.forEach(product => { %>
+                    <tr>
+                        <td><%= product.name %></td>
+                        <td>₹<%= product.price %></td>
+                        <td><%= product.quantity %></td>
+                        <td><%= product.description %></td>
+                        <td>
+                            <a href="/edit/<%= product._id %>" class="edit">
+                                Edit
+                            </a>
+
+                            <form action="/delete/<%= product._id %>"
+                                  method="POST"
+                                  style="display:inline;">
+                                <button type="submit" class="delete">
+                                    Delete
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+
+        <% if (products.length === 0) { %>
+            <p>No products available.</p>
+        <% } %>
+    </div>
+
+</body>
+</html>
